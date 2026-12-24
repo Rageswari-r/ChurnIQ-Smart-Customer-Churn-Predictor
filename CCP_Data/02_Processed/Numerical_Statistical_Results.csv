@@ -1,0 +1,4 @@
+Feature,U Statistic,P-value,Significant,Conclusion,Adjusted P-value,Significant After Correction
+tenure,7154668.0,2.419635517951866e-208,True,Reject H0,7.258906553855598e-208,True
+MonthlyCharges,3667080.5,3.311627651988585e-54,True,Reject H0,3.311627651988585e-54,True
+TotalCharges,6288982.0,5.685033866207314e-83,True,Reject H0,8.527550799310971e-83,True
